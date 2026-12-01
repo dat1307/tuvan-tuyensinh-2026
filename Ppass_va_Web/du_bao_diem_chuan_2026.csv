@@ -1,0 +1,105 @@
+﻿stt,school_code,school_name,major_code,major_name,combos_raw,primary_combo,valid_combos,is_standard_scale,cutoff_2024,cutoff_2025,cutoff_2026,top_pct_2025,top_pct_2026,Diem_Chuan_2026_Du_Bao,Sai_So_Du_Bao,du_bao_cv
+1,HUST,Đại học Bách Khoa Hà Nội,IT1,CNTT: Khoa học Máy tính (IT1),"A00, A01",A00,"A00,A01",True,28.53,29.19,29.27,0.1128,0.0696,29.39,0.12,29.31
+2,HUST,Đại học Bách Khoa Hà Nội,IT2,CNTT: Kỹ thuật Máy tính (IT2),"A00, A01",A00,"A00,A01",True,28.48,28.83,28.91,0.3853,0.1124,29.11,0.2,29.08
+3,HUST,Đại học Bách Khoa Hà Nội,IT-E6,Công nghệ thông tin (Việt - Nhật) (IT-E6),"A00, A01",A00,"A00,A01",True,27.35,27.97,27.74,1.4229,0.8765,28.39,0.65,28.37
+4,HUST,Đại học Bách Khoa Hà Nội,IT-E7,Công nghệ thông tin (Global ICT) (IT-E7),"A00, A01",A00,"A00,A01",True,28.01,28.66,28.75,0.3853,0.1895,28.95,0.2,29.05
+5,HUST,Đại học Bách Khoa Hà Nội,IT-E10,Khoa học dữ liệu và Trí tuệ nhân tạo (CT tiên tiến) (IT-E10),"A00, A01",A00,"A00,A01",True,28.22,29.39,29.54,0.0555,0.0314,29.53,-0.01,29.4
+6,HUST,Đại học Bách Khoa Hà Nội,IT-E15,An toàn không gian số - Cyber Security (CT tiên tiến) (IT-E15),"A00, A01",A00,"A00,A01",True,27.9,28.69,29.01,0.3853,0.1124,28.97,-0.04,28.95
+7,HUST,Đại học Bách Khoa Hà Nội,EE1,Kỹ thuật Điện (EE1),"A00, A01",A00,"A00,A01",True,26.81,27.55,28.24,2.561,0.4514,28.04,-0.2,28.12
+8,HUST,Đại học Bách Khoa Hà Nội,EE2,Kỹ thuật Điều khiển - Tự động hóa (EE2),"A00, A01",A00,"A00,A01",True,28.16,28.48,28.98,0.6381,0.1124,28.82,-0.16,28.91
+9,HUST,Đại học Bách Khoa Hà Nội,ET1,Kỹ thuật Điện tử - Viễn thông (ET1),"A00, A01",A00,"A00,A01",True,27.41,28.07,28.57,0.9957,0.19,28.47,-0.1,28.56
+10,HUST,Đại học Bách Khoa Hà Nội,ET-E16,Truyền thông số và Kỹ thuật đa phương tiện (CT tiên tiến) (ET-E16),"A00, A01",A00,"A00,A01",True,26.61,26.62,27.48,4.9032,1.1721,27.31,-0.17,27.33
+11,HUST,Đại học Bách Khoa Hà Nội,ET-E9,Hệ thống nhúng thông minh và IoT (CT tiên tiến) (ET-E9),"A00, A01",A00,"A00,A01",True,27.21,27.85,28.4,1.4242,0.3007,28.29,-0.11,28.2
+12,HUST,Đại học Bách Khoa Hà Nội,ME1,Kỹ thuật Cơ điện tử (ME1),"A00, A01",A00,"A00,A01",True,27.49,27.9,28.47,1.4242,0.2996,28.34,-0.13,28.34
+13,HUST,Đại học Bách Khoa Hà Nội,ME2,Kỹ thuật Cơ khí (ME2),"A00, A01",A00,"A00,A01",True,25.8,26.62,27.57,4.9032,0.8816,27.27,-0.3,27.16
+14,HUST,Đại học Bách Khoa Hà Nội,TE1,Kỹ thuật Ô tô (TE1),"A00, A01",A00,"A00,A01",True,26.99,27.03,27.34,4.0222,1.1784,27.65,0.31,27.71
+15,HUST,Đại học Bách Khoa Hà Nội,TE2,Kỹ thuật Cơ khí động lực (TE2),"A00, A01",A00,"A00,A01",True,26.12,26.25,27.08,6.7651,1.5402,27.0,-0.08,26.93
+16,HUST,Đại học Bách Khoa Hà Nội,ME-E1,Kỹ thuật Cơ điện tử (CT tiên tiến) (ME-E1),"A00, A01",A00,"A00,A01",True,26.38,26.74,27.83,4.8872,0.6431,27.39,-0.44,27.41
+17,HUST,Đại học Bách Khoa Hà Nội,CH1,Kỹ thuật Hóa học (CH1),"A00, B00, D07",A00,"A00,B00,D07",True,24.38,24.05,25.5,17.5697,6.8414,25.09,-0.41,25.0
+18,HUST,Đại học Bách Khoa Hà Nội,BF1,Kỹ thuật Sinh học (BF1),"A00, B00, D07",A00,"A00,B00,D07",True,24.0,23.02,24.56,23.3995,11.2611,24.22,-0.34,24.27
+19,HUST,Đại học Bách Khoa Hà Nội,EV1,Kỹ thuật Môi trường (EV1),"A00, A01, B00",A00,"A00,A01,B00",True,22.1,22.22,23.72,28.2392,18.0312,23.59,-0.13,23.66
+20,HUST,Đại học Bách Khoa Hà Nội,MS1,Kỹ thuật Vật liệu (MS1),"A00, A01, D07",A00,"A00,A01,D07",True,24.9,25.39,26.63,9.9883,2.5519,26.17,-0.46,26.21
+21,HUST,Đại học Bách Khoa Hà Nội,EM1,Quản trị năng lượng (EM1),"A00, A01, D01",A00,"A00,A01,D01",True,25.4,23.7,24.56,18.9895,11.2611,23.98,-0.58,23.64
+22,HUST,Đại học Bách Khoa Hà Nội,EM2,Quản lý công nghiệp (EM2),"A00, A01, D01",A00,"A00,A01,D01",True,25.6,23.9,25.07,17.7275,8.2561,24.14,-0.93,23.8
+23,HUST,Đại học Bách Khoa Hà Nội,EM3,Quản trị kinh doanh (EM3),"A00, A01, D01",A00,"A00,A01,D01",True,25.77,24.3,24.12,16.1979,14.6147,24.48,0.36,24.51
+24,HUST,Đại học Bách Khoa Hà Nội,EM-E13,Phân tích kinh doanh (CT tiên tiến) (EM-E13),"A00, A01, D01",A00,"A00,A01,D01",True,25.5,23.06,23.38,22.1091,20.3879,23.42,0.04,23.08
+25,HUST,Đại học Bách Khoa Hà Nội,FL1,Tiếng Anh KHKT và Công nghệ (FL1),"D01, A01",D01,"D01,A01",True,25.0,24.3,23.0,2.4809,12.2496,23.23,0.23,24.28
+26,HUST,Đại học Bách Khoa Hà Nội,FL2,Tiếng Anh chuyên nghiệp quốc tế (FL2),"D01, A01",D01,"D01,A01",True,23.81,24.3,20.75,2.4809,31.7848,23.22,2.47,24.25
+27,HaUI,Trường Đại học Công nghiệp Hà Nội,7480201,Công nghệ thông tin,"A00, A01, D01",A00,"A00,A01,D01",True,25.22,23.09,22.0,22.1085,32.4,22.82,0.82,22.8
+28,HaUI,Trường Đại học Công nghiệp Hà Nội,7480104,Hệ thống thông tin,"A00, A01, D01",A00,"A00,A01,D01",True,24.44,21.1,21.0,35.7417,40.6674,21.14,0.14,21.33
+29,HaUI,Trường Đại học Công nghiệp Hà Nội,74802021,An toàn thông tin,"A00, A01, D01",A00,"A00,A01,D01",True,24.39,23.43,23.7,20.4273,18.0312,23.16,-0.54,23.26
+30,HaUI,Trường Đại học Công nghiệp Hà Nội,7510303,Công nghệ kỹ thuật điều khiển và tự động hóa,"A00, A01, D07",A00,"A00,A01,D07",True,26.05,26.27,27.39,6.7651,1.1784,26.27,-1.12,26.47
+31,HaUI,Trường Đại học Công nghiệp Hà Nội,75190071,"Công nghệ kỹ thuật điện, điện tử","A00, A01, D07",A00,"A00,A01,D07",True,24.51,23.93,25.14,17.5746,8.2561,24.34,-0.8,24.35
+32,HaUI,Trường Đại học Công nghiệp Hà Nội,7510302,Công nghệ kỹ thuật điện tử - viễn thông,"A00, A01, D07",A00,"A00,A01,D07",True,24.4,22.75,23.47,24.963,20.0239,23.33,-0.14,23.3
+33,HaUI,Trường Đại học Công nghiệp Hà Nội,7510203,Công nghệ kỹ thuật cơ điện tử,"A00, A01, D07",A00,"A00,A01,D07",True,25.41,25.17,26.5,11.106,3.1499,25.37,-1.13,25.36
+34,HaUI,Trường Đại học Công nghiệp Hà Nội,7510206,Công nghệ kỹ thuật ô tô,"A00, A01, D07",A00,"A00,A01,D07",True,24.82,22.5,22.75,26.5654,26.1103,23.09,0.34,23.06
+35,HaUI,Trường Đại học Công nghiệp Hà Nội,7510201,Công nghệ kỹ thuật cơ khí,"A00, A01, D07",A00,"A00,A01,D07",True,24.35,23.72,24.68,18.9895,11.0471,24.17,-0.51,24.12
+36,HaUI,Trường Đại học Công nghiệp Hà Nội,7340101,Quản trị kinh doanh,"A00, A01, D01",A00,"A00,A01,D01",True,24.31,20.25,19.0,42.6541,56.0748,20.42,1.42,20.5
+37,HaUI,Trường Đại học Công nghiệp Hà Nội,7340301,Kế toán,"A00, A01, D01",A00,"A00,A01,D01",True,24.01,20.0,19.0,44.5851,56.0748,20.22,1.22,20.43
+38,HaUI,Trường Đại học Công nghiệp Hà Nội,7340201,Tài chính - Ngân hàng,"A00, A01, D01",A00,"A00,A01,D01",True,24.74,20.75,19.0,38.8502,56.0748,20.82,1.82,20.69
+39,HaUI,Trường Đại học Công nghiệp Hà Nội,7340115,Marketing,"A00, A01, D01",A00,"A00,A01,D01",True,25.33,22.5,21.0,26.5654,40.6674,22.3,1.3,22.47
+40,HaUI,Trường Đại học Công nghiệp Hà Nội,7510605,Logistics và quản lý chuỗi cung ứng,"A00, A01, D01, D07",A00,"A00,A01,D01,D07",True,25.89,22.76,23.48,24.963,20.0033,22.39,-1.09,22.32
+41,HaUI,Trường Đại học Công nghiệp Hà Nội,7220201,Ngôn ngữ Anh,"D01, A01",D01,"D01,A01",True,24.68,21.35,20.5,17.9857,34.4152,20.05,-0.45,19.77
+42,HaUI,Trường Đại học Công nghiệp Hà Nội,7220204,Ngôn ngữ Trung Quốc,"D01, D04",D01,D01,True,25.58,23.0,23.72,7.7128,7.8445,21.84,-1.88,21.46
+43,HaUI,Trường Đại học Công nghiệp Hà Nội,7220210,Ngôn ngữ Hàn Quốc,"D01, D15",D01,D01,True,24.86,21.5,21.0,17.7489,29.1941,20.58,-0.42,20.35
+44,HaUI,Trường Đại học Công nghiệp Hà Nội,7220209,Ngôn ngữ Nhật,"D01, D07",D01,"D01,D07",True,24.0,20.0,18.25,33.1715,60.0355,19.34,1.09,20.13
+45,UTC,Đại học Giao thông Vận tải Hà Nội,7480201,Công nghệ thông tin,"A00, A01, D07",A00,"A00,A01,D07",True,25.41,23.7,24.2,18.9895,14.3517,24.5,0.3,24.69
+46,UTC,Đại học Giao thông Vận tải Hà Nội,7520216,Kỹ thuật điều khiển và tự động hóa,"A00, A01, D07",A00,"A00,A01,D07",True,25.89,25.42,26.5,9.9155,3.1499,25.97,-0.53,25.82
+47,UTC,Đại học Giao thông Vận tải Hà Nội,7520207,Kỹ thuật điện tử - viễn thông,"A00, A01, D07",A00,"A00,A01,D07",True,25.15,23.67,24.87,18.9895,9.7095,24.48,-0.39,24.27
+48,UTC,Đại học Giao thông Vận tải Hà Nội,7520201,Kỹ thuật điện,"A00, A01, D07",A00,"A00,A01,D07",True,24.63,23.88,25.63,17.7275,5.7943,24.69,-0.94,24.53
+49,UTC,Đại học Giao thông Vận tải Hà Nội,7520130,Kỹ thuật ô tô,"A00, A01, D07",A00,"A00,A01,D07",True,25.35,23.66,24.76,18.9895,11.0414,24.46,-0.3,24.23
+50,UTC,Đại học Giao thông Vận tải Hà Nội,7520114,Kỹ thuật cơ điện tử,"A00, A01, D07",A00,"A00,A01,D07",True,25.66,24.93,26.23,12.3138,3.8815,25.55,-0.68,25.47
+51,UTC,Đại học Giao thông Vận tải Hà Nội,7520103,Kỹ thuật cơ khí,"A00, A01, D07",A00,"A00,A01,D07",True,24.93,25.95,26.01,7.7503,4.7369,26.36,0.35,26.15
+52,UTC,Đại học Giao thông Vận tải Hà Nội,7510605,Logistics và quản lý chuỗi cung ứng,"A00, A01, D01, D07",A00,"A00,A01,D01,D07",True,26.45,27.52,26.44,2.561,3.1499,26.79,0.35,26.68
+53,UTC,Đại học Giao thông Vận tải Hà Nội,7840101,Khai thác vận tải,"A00, A01, D01, D07",A00,"A00,A01,D01,D07",True,25.07,24.99,24.83,12.3138,9.7095,24.77,-0.06,24.55
+54,UTC,Đại học Giao thông Vận tải Hà Nội,7340101,Quản trị kinh doanh,"A00, A01, D01, D07",A00,"A00,A01,D01,D07",True,25.1,25.41,24.01,9.9155,16.1509,25.1,1.09,25.32
+55,UTC,Đại học Giao thông Vận tải Hà Nội,7340301,Kế toán,"A00, A01, D01, D07",A00,"A00,A01,D01,D07",True,25.2,25.41,24.65,9.9155,11.2611,25.11,0.46,25.14
+56,UTC,Đại học Giao thông Vận tải Hà Nội,7340201,Tài chính - Ngân hàng,"A00, A01, D01, D07",A00,"A00,A01,D01,D07",True,25.46,25.86,24.34,7.7836,12.844,25.47,1.13,25.68
+57,UTC,Đại học Giao thông Vận tải Hà Nội,7580301,Kinh tế xây dựng,"A00, A01, D01, D07",A00,"A00,A01,D01,D07",True,24.45,24.08,24.2,16.3366,14.3517,24.02,-0.18,24.04
+58,UTC,Đại học Giao thông Vận tải Hà Nội,7580205,Kỹ thuật xây dựng công trình giao thông (Chuyên ngành đường sắt tốc độ cao),"A00, A01, C01, D07",A00,"A00,A01,D07",True,,22.47,,26.5789,,25.13,,
+59,UTC,Đại học Giao thông Vận tải Hà Nội,7580205,Kỹ thuật xây dựng công trình giao thông,"A00, A01, C01, D07",A00,"A00,A01,D07",True,21.15,17.94,21.31,60.8428,37.1254,19.67,-1.64,19.12
+60,UTC,Đại học Giao thông Vận tải Hà Nội,7580201,Kỹ thuật xây dựng,"A00, A01, C01, D07",A00,"A00,A01,D07",True,23.19,22.44,22.44,26.5789,28.2508,23.41,0.97,23.24
+61,UTC,Đại học Giao thông Vận tải Hà Nội,7580202,Kỹ thuật xây dựng công trình thủy,"A00, A01, C01, D07",A00,"A00,A01,D07",True,21.15,20.48,21.88,40.7873,32.954,21.82,-0.06,21.65
+62,HUCE,Trường Đại học Xây dựng Hà Nội,7520216,Kỹ thuật điều khiển và tự động hóa,"A00, A01, C01, D07",A00,"A00,A01,D07",True,,27.0,28.0,4.0222,0.6414,28.75,0.75,28.78
+63,HUCE,Trường Đại học Xây dựng Hà Nội,7520103_03,Kỹ thuật cơ khí/ Kỹ thuật cơ điện,"A00, A01, C01, D07",A00,"A00,A01,D07",True,23.95,25.3,25.7,11.1054,5.7173,25.6,-0.1,25.45
+64,HUCE,Trường Đại học Xây dựng Hà Nội,7480201,Công nghệ thông tin,"A00, A01, C01, D01, D07",A00,"A00,A01,D01,D07",True,24.75,25.6,23.76,8.8255,18.0203,25.03,1.27,25.26
+65,HUCE,Trường Đại học Xây dựng Hà Nội,7520201,Kỹ thuật điện,"A00, A01, C01, D07",A00,"A00,A01,D07",True,23.8,25.75,26.62,8.7774,2.5519,25.93,-0.69,25.71
+66,HUCE,Trường Đại học Xây dựng Hà Nội,7520103,Kỹ thuật cơ khí,"A00, A01, C01, D07",A00,"A00,A01,D07",True,24.0,25.6,26.14,8.8255,3.9346,25.83,-0.31,25.77
+67,HUCE,Trường Đại học Xây dựng Hà Nội,7520103_04,Kỹ thuật cơ khí/ Kỹ thuật ô tô,"A00, A01, C01, D07",A00,"A00,A01,D07",True,24.35,25.4,24.89,9.9883,9.7095,25.71,0.82,25.64
+68,HUCE,Trường Đại học Xây dựng Hà Nội,7510605,Logistics và Quản lý chuỗi cung ứng,"A00, A01, C01, D01, D07",A00,"A00,A01,D01,D07",True,24.8,26.0,25.45,7.7503,6.8431,25.33,-0.12,25.4
+69,HUCE,Trường Đại học Xây dựng Hà Nội,7580301,Kinh tế xây dựng,"A00, A01, C01, D01, D07",A00,"A00,A01,D01,D07",True,23.9,24.9,24.92,12.3983,9.5332,24.44,-0.48,24.66
+70,HUCE,Trường Đại học Xây dựng Hà Nội,7340409,Quản lý dự án,"A00, A01, C01, D01, D07",A00,"A00,A01,D01,D07",True,21.0,24.55,24.5,14.8311,12.5952,23.92,-0.58,23.9
+71,HUCE,Trường Đại học Xây dựng Hà Nội,7580201_01,Kỹ thuật xây dựng/ Xây dựng Dân dụng và Công nghiệp,"A00, A01, C01, D07",A00,"A00,A01,D07",True,22.5,24.0,25.15,17.5697,8.2561,24.51,-0.64,24.38
+72,HUCE,Trường Đại học Xây dựng Hà Nội,7580205_02,Kỹ thuật xây dựng công trình Giao thông/ Đường sắt tốc độ cao và đường sắt đô thị,"A00, A01, C01, D01, D07",A00,"A00,A01,D01,D07",True,,22.45,24.26,26.5789,14.3454,24.16,-0.1,24.3
+73,HUCE,Trường Đại học Xây dựng Hà Nội,7580201,Kỹ thuật xây dựng,"A00, A01, C01, D07",A00,"A00,A01,D07",True,21.9,23.85,24.45,17.7275,12.6026,24.35,-0.1,24.58
+74,HUCE,Trường Đại học Xây dựng Hà Nội,7580201_04,Kỹ thuật xây dựng/ Kỹ thuật công trình thủy,"A00, A01, C01, D07",A00,"A00,A01,D07",True,17.0,22.5,23.02,26.5654,23.9978,22.75,-0.27,22.64
+75,HUCE,Trường Đại học Xây dựng Hà Nội,7580201_05,Kỹ thuật xây dựng/ Kỹ thuật công trình biển,"A00, A01, C01, D07",A00,"A00,A01,D07",True,17.0,22.4,23.37,26.8872,20.3879,22.68,-0.69,22.71
+76,HUCE,Trường Đại học Xây dựng Hà Nội,7580101,Kiến trúc,"V00, V01, V02",V00,,False,21.9,21.9,21.87,,,22.03,0.16,22.42
+77,HUCE,Trường Đại học Xây dựng Hà Nội,7580105,Quy hoạch vùng và đô thị,"A00, A01, V00, V01",A00,"A00,A01",True,21.1,21.3,21.6,33.9377,35.0403,22.4,0.8,22.42
+78,HUCE,Trường Đại học Xây dựng Hà Nội,7520320,Kỹ thuật Môi trường,"A00, A01, B00, D07",A00,"A00,A01,B00,D07",True,17.0,23.0,22.82,23.3995,24.4743,23.1,0.28,23.25
+79,HUMG,Trường Đại học Mỏ - Địa chất,7520216,Kỹ thuật Điều khiển và Tự động hóa,"A00, A01, D07, C01",A00,"A00,A01,D07",True,24.5,25.25,24.75,11.1054,11.0414,24.89,0.14,25.01
+80,HUMG,Trường Đại học Mỏ - Địa chất,7510301,"Công nghệ kỹ thuật Điện, Điện tử","A00, A01, D07, C01",A00,"A00,A01,D07",True,23.75,24.0,23.75,17.5697,18.0203,23.89,0.14,23.84
+81,HUMG,Trường Đại học Mỏ - Địa chất,7520114,Kỹ thuật Cơ điện tử,"A00, A01, D07, C01",A00,"A00,A01,D07",True,24.0,23.5,23.0,20.4155,23.9978,23.48,0.48,23.62
+82,HUMG,Trường Đại học Mỏ - Địa chất,7480201,Công nghệ thông tin,"A00, A01, D07, C01",A00,"A00,A01,D07",True,23.75,21.5,21.0,33.4322,40.6674,21.77,0.77,21.95
+83,HUMG,Trường Đại học Mỏ - Địa chất,7460108,Khoa học dữ liệu,"A00, A01, D07, C01",A00,"A00,A01,D07",True,21.75,20.0,20.5,44.5851,44.5472,20.58,0.08,20.33
+84,HUMG,Trường Đại học Mỏ - Địa chất,7480206,Địa tin học,"A00, A01, D07, B00",A00,"A00,A01,D07,B00",True,17.5,16.0,15.5,76.127,79.6144,17.36,1.86,17.41
+85,HUMG,Trường Đại học Mỏ - Địa chất,7220204,Ngôn ngữ Trung Quốc,"D01, D04, D14, D15",D01,D01,True,,25.5,24.6,0.8698,3.7135,25.06,0.46,25.73
+86,HUMG,Trường Đại học Mỏ - Địa chất,7220201,Ngôn ngữ Anh,"D01, A01, D14, D15",D01,"D01,A01",True,,22.0,23.0,13.8199,12.2496,21.78,-1.22,21.22
+87,HUMG,Trường Đại học Mỏ - Địa chất,7340301,Kế toán,"A00, A01, D01, D07",A00,"A00,A01,D01,D07",True,23.75,22.75,23.25,24.963,21.9475,22.09,-1.16,22.2
+88,HUMG,Trường Đại học Mỏ - Địa chất,7340201,Tài chính - Ngân hàng,"A00, A01, D01, D07",A00,"A00,A01,D01,D07",True,23.75,23.0,23.15,23.3995,22.3698,22.31,-0.84,21.88
+89,HUMG,Trường Đại học Mỏ - Địa chất,7340101,Quản trị kinh doanh,"A00, A01, D01, D07",A00,"A00,A01,D01,D07",True,23.75,23.0,22.6,23.3995,26.6165,22.31,-0.29,21.88
+90,HUMG,Trường Đại học Mỏ - Địa chất,7520103,Kỹ thuật Cơ khí,"A00, A01, D07, C01",A00,"A00,A01,D07",True,24.0,22.5,23.5,26.5654,20.0033,22.62,-0.88,22.43
+91,HUMG,Trường Đại học Mỏ - Địa chất,7520130,Kỹ thuật Ô tô,"A00, A01, D07, C01",A00,"A00,A01,D07",True,24.0,23.0,21.0,23.3995,40.6674,23.05,2.05,23.18
+92,HUMG,Trường Đại học Mỏ - Địa chất,7580201,Kỹ thuật Xây dựng,"A00, A01, D07, C01",A00,"A00,A01,D07",True,20.5,19.5,17.0,48.521,70.2364,20.2,3.2,20.24
+93,HUMG,Trường Đại học Mỏ - Địa chất,7580205,Kỹ thuật Xây dựng Công trình giao thông,"A00, A01, D07, C01",A00,"A00,A01,D07",True,17.0,18.5,16.0,56.5395,76.6133,19.23,3.23,19.27
+94,HUMG,Trường Đại học Mỏ - Địa chất,7580106,Quản lý đô thị và công trình,"A00, A01, D01, D07",A00,"A00,A01,D01,D07",True,,15.0,19.0,82.9088,56.0748,17.45,-1.55,16.79
+95,HUMG,Trường Đại học Mỏ - Địa chất,7520503,Kỹ thuật Trắc địa - Bản đồ,"A00, A01, D07, C01",A00,"A00,A01,D07",True,15.5,15.25,17.0,81.3446,70.2364,16.75,-0.25,16.64
+96,HUMG,Trường Đại học Mỏ - Địa chất,7850103,Quản lý đất đai,"A00, A01, D01, B00",A00,"A00,A01,D01,B00",True,23.1,18.5,20.0,56.5395,48.5263,18.48,-1.52,18.19
+97,HUMG,Trường Đại học Mỏ - Địa chất,7850101,Quản lý tài nguyên và môi trường,"A00, A01, D01, B00",A00,"A00,A01,D01,B00",True,21.5,18.5,19.5,56.5395,52.3593,18.57,-0.93,18.29
+98,HUMG,Trường Đại học Mỏ - Địa chất,7520601,Kỹ thuật Mỏ,"A00, A01, D07, B00",A00,"A00,A01,D07,B00",True,17.0,17.0,19.0,68.6307,56.0748,18.18,-0.82,18.21
+99,HUMG,Trường Đại học Mỏ - Địa chất,7520604,Kỹ thuật Dầu khí,"A00, A01, D07, B00",A00,"A00,A01,D07,B00",True,19.0,17.0,20.5,68.6307,44.5472,18.15,-2.35,18.08
+100,HUMG,Trường Đại học Mỏ - Địa chất,7520501,Kỹ thuật Địa chất,"A00, A01, D07, B00",A00,"A00,A01,D07,B00",True,15.0,15.0,16.5,82.9088,73.4999,16.54,0.04,16.62
+101,HUMG,Trường Đại học Mỏ - Địa chất,7520502,Kỹ thuật Địa vật lý,"A00, A01, D07, B00",A00,"A00,A01,D07,B00",True,15.0,15.0,16.0,82.9088,76.6133,16.54,0.54,16.58
+102,HUMG,Trường Đại học Mỏ - Địa chất,7520607,Kỹ thuật Tuyển khoáng,"A00, A01, D07, B00",A00,"A00,A01,D07,B00",True,18.0,17.0,17.5,68.6307,66.8554,18.17,0.67,18.15
+103,HUMG,Trường Đại học Mỏ - Địa chất,7520301,Kỹ thuật Hóa học,"A00, A01, D07, B00",A00,"A00,A01,D07,B00",True,19.0,19.0,22.0,52.5943,32.4,19.81,-2.19,19.83
+104,HUMG,Trường Đại học Mỏ - Địa chất,7520320,Kỹ thuật Môi trường,"A00, A01, D07, B00",A00,"A00,A01,D07,B00",True,16.0,15.5,16.5,79.6375,73.4999,16.95,0.45,16.89
